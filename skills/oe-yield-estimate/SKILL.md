@@ -171,9 +171,17 @@ Web search: "[Company Name] revenue growth drivers" OR "[Company Name] long term
 
 ### 5.2 Cross-Check Against Historical OE Growth
 
-Using the 3 years of FMP data, calculate a rough OE for the oldest year (same components as Step 4) and compare to the most recent year. Compute the approximate 2-year CAGR. This doesn't need to be precise — it's a sanity check. If your estimated g1 is significantly higher than this historical OE growth trajectory, you need a specific reason why growth will accelerate — or you should revise down.
+Using the 3 years of FMP data, calculate a rough **total** OE (not per-share) for the oldest year using the same components as Step 4, and compare to the most recent year. Compute the approximate 2-year CAGR. Use total dollars, not per-share — per-share growth includes buyback accretion, which you want to exclude (see 5.3). This doesn't need to be precise — it's a sanity check. If your estimated g1 is significantly higher than this historical total OE growth, you need a specific reason why growth will accelerate — or you should revise down.
 
-### 5.3 Set Growth Rates
+### 5.3 Exclude Buybacks from Growth
+
+**Critical:** Your growth rate should reflect the business growing — revenue, earnings power, new customers, pricing, geographic expansion. It should NOT include per-share accretion from buybacks.
+
+Buybacks shrink the share count, which makes OE per share grow faster than the business itself. That's real value to shareholders, but it's **icing on the cake, not the cake.** If a business grows OE at 6% and buys back 3% of shares annually, the per-share growth is ~9% — but your g1 should be 6%, not 9%. The buyback benefit comes on top of the expected return you calculate.
+
+When cross-checking historical OE growth (Step 5.2), use **total OE growth**, not per-share OE growth. If you only have per-share data, check whether the share count shrank materially over the period and adjust accordingly.
+
+### 5.4 Set Growth Rates
 
 **g1 (Years 1-10):** Conservative estimate grounded in the specific drivers you identified. Must be supported by:
 - The business drivers you researched
